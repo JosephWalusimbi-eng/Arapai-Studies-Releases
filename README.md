@@ -50,4 +50,8 @@ On Windows the model runs in [Ollama](https://ollama.com/download), a free progr
 - Lecture files belong to their authors. Do not share your semester file publicly.
 - Scanned pages cannot be searched. Save old `.ppt` and `.doc` files as `.pptx` and `.docx`.
 
+## For secondary schools
+
+[Arapai Tutor](https://github.com/JosephWalusimbi-eng/Arapai-Tutor-Releases) is a separate free app for Windows. It has ready-made lessons on linear equations, quadratic equations and electric circuits, and works without internet.
+
 [Privacy policy](PRIVACY_POLICY.md) · [Open-source licences](licences.txt) · Contact: arapaigroup@gmail.com
