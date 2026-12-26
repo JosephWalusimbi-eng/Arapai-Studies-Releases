@@ -9,6 +9,8 @@ By Arapai Technologies International
 - See what to study today, based on exam dates, prerequisites and what you are starting to forget.
 - Search all your notes and textbooks at once, with page numbers.
 - Not in your notes? Look on Wikipedia, or ask an AI model that runs on your own device without internet.
+- Read your real lecture pages on the phone, with zoom and a go-to-page box.
+- Study in optional 25-minute blocks with breaks.
 - No account, no ads, no tracking. Your files and progress stay with you.
 
 <p><img src="docs/today.png" width="66%" alt="The Today page: the next lesson to study and a plan for the day"> <img src="docs/phone.png" width="19%" alt="The same page on an Android phone"></p>
